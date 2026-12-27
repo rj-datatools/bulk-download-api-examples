@@ -14,6 +14,7 @@ The scripts are free (MIT license). The two tools they use are made by us, RJ Da
 | 📊 Export every page of an API to CSV | [`all_pages_to_csv.py`](call-apis/all_pages_to_csv.py) |
 | 🔁 Send one API call for each row of data | [`one_call_per_row.py`](call-apis/one_call_per_row.py) |
 | 💻 Run a curl command in the cloud | [`run_curl.py`](call-apis/run_curl.py) |
+| 📋 Run many curl commands in one go | [`many_curl_commands.py`](call-apis/many_curl_commands.py) |
 
 ## 🚀 Start in three steps
 
