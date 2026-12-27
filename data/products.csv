@@ -1,0 +1,4 @@
+SKU,Product,Category,Image Src
+BK-001,Country list,Data,https://raw.githubusercontent.com/datasets/country-list/master/data.csv
+BK-002,Airport notes,Notes,"https://raw.githubusercontent.com/datasets/airport-codes/main/README.md, https://raw.githubusercontent.com/datasets/country-list/main/README.md"
+BK-003,Test document,Documents,https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
